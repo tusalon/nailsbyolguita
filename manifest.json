@@ -1,0 +1,22 @@
+{
+  "name": "NailsByOlguita",
+  "short_name": "NailsByOlgui",
+  "description": "Uñas y belleza - Tu espacio de cuidado personal",
+  "start_url": "/nailsbyolguita/",
+  "scope": "/nailsbyolguita/",
+  "display": "standalone",
+  "background_color": "#ec4899",
+  "theme_color": "#ec4899",
+  "icons": [
+    {
+      "src": "/nailsbyolguita/icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/nailsbyolguita/icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
